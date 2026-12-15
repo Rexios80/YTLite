@@ -188,7 +188,7 @@ runs:
       if: ${{ inputs.enable_youpip == 'true' }}
       shell: bash
       run: |
-        cd YouPiP && make clean package DEBUG=0 FINALPACKAGE=1
+        cd YouPiP && make clean package DEBUG=0 FINALPACKAGE=1 TARGET=iphone:clang:latest:15.0
         mv packages/*.deb ../youpip.deb
 
     - name: Build YTUHD
